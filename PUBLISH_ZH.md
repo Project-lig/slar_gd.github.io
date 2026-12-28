@@ -1,8 +1,8 @@
-# 发布到 Hechen-cc/SLAR-GDA
+# 发布到 Project-lig/slar_gd.github.io
 
-目标仓库：https://github.com/Hechen-cc/SLAR-GDA
+目标仓库：https://github.com/Project-lig/slar_gd.github.io
 
-目标网页：https://hechen-cc.github.io/SLAR-GDA/
+目标网页：https://project-lig.github.io/slar_gd.github.io/
 
 仓库文件已按此网址配置。`web/`包含网站与全部预测结果；`.github/workflows/pages.yml`是自动部署配置。四个下载链接对应的文件、实际结果分块和数据来源均已在README说明。
 
