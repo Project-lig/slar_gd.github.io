@@ -51,8 +51,8 @@ ontology labels are retained in catalog.ontologyName. Gene indices in the binary
 files are catalog positions, not NCBI Gene identifiers. External database links
 are searches and do not themselves establish evidence for a candidate.
 
-GitHub repository: https://github.com/Hechen-cc/SLAR_GD
-GitHub Pages: https://hechen-cc.github.io/SLAR_GD/
+GitHub repository: https://github.com/Project-lig/slar_gd.github.io
+GitHub Pages: https://project-lig.github.io/slar_gd.github.io/
 Source provenance and artifact fingerprints: provenance.json
 This download contains prediction results, not the full original training datasets.
 
