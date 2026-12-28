@@ -67,12 +67,12 @@ def main():
                 local=WEB/unquote(url.path)
                 require(local.exists(),f'Missing HTML resource: {value}')
     html=(WEB/'index.html').read_text(encoding='utf-8');Paths().feed(html)
-    require('https://hechen-cc.github.io/SLAR_GD/' in html,'Wrong canonical URL')
+    require('https://project-lig.github.io/slar_gd.github.io/' in html,'Wrong canonical URL')
     reader=(WEB/'data/read_results.py').read_text(encoding='utf-8')
-    require("DEFAULT_BASE = 'https://hechen-cc.github.io/SLAR_GD/data/'" in reader,'Wrong reader data URL')
+    require("DEFAULT_BASE = 'https://project-lig.github.io/slar_gd.github.io/data/'" in reader,'Wrong reader data URL')
     for name in ['index.html','app.js','data/read_results.py','data/README.txt']:
         require('chatgpt.site' not in (WEB/name).read_text(encoding='utf-8'),f'Old host in {name}')
-    require(provenance['repository']=='https://github.com/Hechen-cc/SLAR_GD','Wrong repository')
-    print(json.dumps({'diseaseBlocks':len(known_blocks),'geneBlocks':len(reverse_blocks),'diseases':13074,'genes':8947,'candidatePairs':total,'allBlockHashesVerified':True,'relativeAssetPathsVerified':True,'githubPagesUrl':'https://hechen-cc.github.io/SLAR_GD/'},indent=2))
+    require(provenance['repository']=='https://github.com/Project-lig/slar_gd.github.io','Wrong repository')
+    print(json.dumps({'diseaseBlocks':len(known_blocks),'geneBlocks':len(reverse_blocks),'diseases':13074,'genes':8947,'candidatePairs':total,'allBlockHashesVerified':True,'relativeAssetPathsVerified':True,'githubPagesUrl':'https://project-lig.github.io/slar_gd.github.io/'},indent=2))
 
 if __name__=='__main__':main()
