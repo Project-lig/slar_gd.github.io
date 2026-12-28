@@ -18,7 +18,7 @@ try:
 except ImportError:
     brotli = None
 
-DEFAULT_BASE = 'https://hechen-cc.github.io/SLAR_GD/data/'
+DEFAULT_BASE = 'https://project-lig.github.io/slar_gd.github.io/data/'
 
 def get(base, name):
     request = Request(base.rstrip('/')+'/'+name, headers={
