@@ -20,8 +20,8 @@
   "inference_during_packaging": false,
   "branch_ablations_included": false,
   "score_transform": "Lossless encoding and Brotli compression, no score quantization or model inference",
-  "website": "https://hechen-cc.github.io/SLAR_GD/",
-  "repository": "https://github.com/Hechen-cc/SLAR_GD",
+ "website": "https://project-lig.github.io/slar_gd.github.io/",
+"repository": "https://github.com/Project-lig/slar_gd.github.io",
   "gene_index": "gene-index.json",
   "gene_order": "Descending saved float32 score, stable disease catalog order for ties",
   "displayAnnotations": {
